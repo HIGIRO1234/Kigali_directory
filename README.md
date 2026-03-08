@@ -75,8 +75,6 @@ Each document represents one place or service listing.
 | `address` | String | Street address in Kigali |
 | `contactNumber` | String | Phone number |
 | `description` | String | Description of the place |
-| `latitude` | Number | Geographic latitude (0.0 if not set) |
-| `longitude` | Number | Geographic longitude (0.0 if not set) |
 | `createdBy` | String | UID of the user who created the listing |
 | `createdAt` | Timestamp | Server timestamp of creation |
 
@@ -149,7 +147,7 @@ This app requires a Firebase project with **Authentication** and **Firestore** e
 
 **b. Add your Android app to Firebase**
 
-1. In the Firebase Console, go to **Project Settings** → **Your apps** → Add Android app
+1. In the Firebase Console, go to **Project Settings** → **Kigali_derectory** → Add Android app
 2. Use the package name `com.example.kigaliDirectory`
 3. Download `google-services.json` and place it at:
    ```
